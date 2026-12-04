@@ -4,7 +4,7 @@ project: lang-nghe-code-tay
 ep: EP01
 seat: sinh-clip-3d
 assignee: takovn2
-status: claimed
+status: in_progress
 claimed_at: "2026-12-04T14:30:00+09:00"
 quota_note: "Sinh video bằng công cụ video của tài khoản Muse bên nhận; trần 24 giờ là của tài khoản đó — hết trần thì ghi chú vào thẻ và dừng."
 inputs:
@@ -35,12 +35,12 @@ Cách làm mỗi đoạn:
    đổi [ ] thành [x].
 
 ## CẢNH 11 — 21 đoạn
-- [ ] canh11-02-giam-doc-gio-tablet | Đoạn 1/21 | Dòng L1a | Đích 10.35s | Nhân vật: GIAMDOC | Ref: giam-doc.png | Giám đốc giơ cao tablet đen, từ màn hình toả quầng sáng xanh trừu tượng; ông mở lời ghi nhận kỳ tích văn hoá sáu mươi năm của làng.
-- [ ] canh11-seg02-noi-tiep | Đoạn 2/21 | Dòng L1b | Đích 4.77s | NỐI TIẾP (hòa tan) | Nhân vật: GIAMDOC | Ref: giam-doc.png | GÓC NỐI TIẾP: cùng bối cảnh và nhân vật của đoạn trước (Giám đốc giơ cao tablet đen, từ màn hình toả quầng sáng xanh trừu tượng; ông mở lời ghi nhận kỳ tích văn hoá sáu mươi năm của làng.), đổi góc máy cận hơn hoặc rộng hơn, chuyển động tiếp nối tự nhiên, giữ nguyên ánh sáng và đạo cụ.
-- [ ] canh11-04-giam-doc-quet-3d | Đoạn 3/21 | Dòng L2a | Đích 11.81s | Nhân vật: GIAMDOC | Ref: giam-doc.png | Giám đốc trình bày phương án quét ba chiều toàn bộ làng: từng mái ngói, bàn phím cổ, quy trình viết mã và nếp sinh hoạt.
-- [ ] canh11-seg04-noi-tiep | Đoạn 4/21 | Dòng L2b | Đích 7.28s | NỐI TIẾP (hòa tan) | Nhân vật: GIAMDOC | Ref: giam-doc.png | GÓC NỐI TIẾP: cùng bối cảnh và nhân vật của đoạn trước (Giám đốc trình bày phương án quét ba chiều toàn bộ làng: từng mái ngói, bàn phím cổ, quy trình viết mã và nếp sinh hoạt.), đổi góc máy cận hơn hoặc rộng hơn, chuyển động tiếp nối tự nhiên, giữ nguyên ánh sáng và đạo cụ.
-- [ ] canh11-06-ti-ha-mieng-oach | Đoạn 5/21 | Dòng L3, L4 | Đích 9.38s | Nhân vật: TI+TUQA | Ref: ti-prompt.png, tu-qa.png | Tí há miệng trầm trồ làng thành bất tử trên mạng; Tư QA liếc nhắc nhóc ngồi im nghe hết câu.
-- [ ] canh11-08-giam-doc-vinh-danh | Đoạn 6/21 | Dòng L5a | Đích 8.57s | Nhân vật: GIAMDOC | Ref: giam-doc.png | Giám đốc nhấn mạnh hình ảnh nghệ nhân vẫn gõ phím truyền nghề trong mô phỏng, tên tuổi lưu danh đời đời, tuyệt đối không phải lãng quên.
+- [x] canh11-02-giam-doc-gio-tablet | Đoạn 1/21 | Dòng L1a | Đích 10.35s | Nhân vật: GIAMDOC | Ref: giam-doc.png | Giám đốc giơ cao tablet đen, từ màn hình toả quầng sáng xanh trừu tượng; ông mở lời ghi nhận kỳ tích văn hoá sáu mươi năm của làng.
+- [x] canh11-seg02-noi-tiep | Đoạn 2/21 | Dòng L1b | Đích 4.77s | NỐI TIẾP (hòa tan) | Nhân vật: GIAMDOC | Ref: giam-doc.png | GÓC NỐI TIẾP: cùng bối cảnh và nhân vật của đoạn trước (Giám đốc giơ cao tablet đen, từ màn hình toả quầng sáng xanh trừu tượng; ông mở lời ghi nhận kỳ tích văn hoá sáu mươi năm của làng.), đổi góc máy cận hơn hoặc rộng hơn, chuyển động tiếp nối tự nhiên, giữ nguyên ánh sáng và đạo cụ.
+- [x] canh11-04-giam-doc-quet-3d | Đoạn 3/21 | Dòng L2a | Đích 11.81s | Nhân vật: GIAMDOC | Ref: giam-doc.png | Giám đốc trình bày phương án quét ba chiều toàn bộ làng: từng mái ngói, bàn phím cổ, quy trình viết mã và nếp sinh hoạt.
+- [x] canh11-seg04-noi-tiep | Đoạn 4/21 | Dòng L2b | Đích 7.28s | NỐI TIẾP (hòa tan) | Nhân vật: GIAMDOC | Ref: giam-doc.png | GÓC NỐI TIẾP: cùng bối cảnh và nhân vật của đoạn trước (Giám đốc trình bày phương án quét ba chiều toàn bộ làng: từng mái ngói, bàn phím cổ, quy trình viết mã và nếp sinh hoạt.), đổi góc máy cận hơn hoặc rộng hơn, chuyển động tiếp nối tự nhiên, giữ nguyên ánh sáng và đạo cụ.
+- [x] canh11-06-ti-ha-mieng-oach | Đoạn 5/21 | Dòng L3, L4 | Đích 9.38s | Nhân vật: TI+TUQA | Ref: ti-prompt.png, tu-qa.png | Tí há miệng trầm trồ làng thành bất tử trên mạng; Tư QA liếc nhắc nhóc ngồi im nghe hết câu.
+- [x] canh11-08-giam-doc-vinh-danh | Đoạn 6/21 | Dòng L5a | Đích 8.57s | Nhân vật: GIAMDOC | Ref: giam-doc.png | Giám đốc nhấn mạnh hình ảnh nghệ nhân vẫn gõ phím truyền nghề trong mô phỏng, tên tuổi lưu danh đời đời, tuyệt đối không phải lãng quên.
 - [ ] canh11-seg07-noi-tiep | Đoạn 7/21 | Dòng L5b | Đích 7.0s | NỐI TIẾP (hòa tan) | Nhân vật: GIAMDOC | Ref: giam-doc.png | GÓC NỐI TIẾP: cùng bối cảnh và nhân vật của đoạn trước (Giám đốc nhấn mạnh hình ảnh nghệ nhân vẫn gõ phím truyền nghề trong mô phỏng, tên tuổi lưu danh đời đời, tuyệt đối không phải lãng quên.), đổi góc máy cận hơn hoặc rộng hơn, chuyển động tiếp nối tự nhiên, giữ nguyên ánh sáng và đạo cụ.
 - [ ] canh11-10-tho-tre-dao-dong | Đoạn 8/21 | Dòng L6a | Đích 11.1s | Nhân vật: (thợ trẻ phụ) | Ref: (không ref) | Dưới sân, hai cậu thợ trẻ voxel liếc nhìn nhau, ánh mắt dao động rõ rệt trước tiền bạc và an nhàn; vài tiếng xì xào nổi lên.
 - [ ] canh11-seg09-noi-tiep | Đoạn 9/21 | Dòng L6b | Đích 5.83s | NỐI TIẾP (hòa tan) | Nhân vật: (thợ trẻ phụ) | Ref: (không ref) | GÓC NỐI TIẾP: cùng bối cảnh và nhân vật của đoạn trước (Dưới sân, hai cậu thợ trẻ voxel liếc nhìn nhau, ánh mắt dao động rõ rệt trước tiền bạc và an nhàn; vài tiếng xì xào nổi lên.), đổi góc máy cận hơn hoặc rộng hơn, chuyển động tiếp nối tự nhiên, giữ nguyên ánh sáng và đạo cụ.
@@ -114,3 +114,14 @@ Cách làm mỗi đoạn:
 - [ ] canh15-seg05-beat | Đoạn 5/7 | Dòng L5a | Đích 3.2s | Nhân vật: CUTO | Ref: cu-to.png | Beat hình theo lời: Đồng hồ một trăm ngày đã bắt đầu đếm ngược. … — dựng đúng bối cảnh đang diễn ra của cảnh, nhân vật đúng thẻ khoá.
 - [ ] canh15-seg06-noi-tiep | Đoạn 6/7 | Dòng L5b | Đích 10.45s | NỐI TIẾP (hòa tan) | Nhân vật: CUTO | Ref: cu-to.png | GÓC NỐI TIẾP: cùng bối cảnh và nhân vật của đoạn trước (Beat hình theo lời: Đồng hồ một trăm ngày đã bắt đầu đếm ngược. … — dựng đúng bối cảnh đang diễn ra của cảnh, nhân vật đúng thẻ khoá.), đổi góc máy cận hơn hoặc rộng hơn, chuyển động tiếp nối tự nhiên, giữ nguyên ánh sáng và đạo cụ.
 - [ ] canh15-seg07-beat | Đoạn 7/7 | Dòng L6 | Đích 6.77s | Nhân vật: CUTO | Ref: cu-to.png | Beat hình theo lời: Họ sẽ phải trả lời trước tổ nghề một câu hỏi lớn nhất đời mì… — dựng đúng bối cảnh đang diễn ra của cảnh, nhân vật đúng thẻ khoá.
+
+## Tiến độ (cập nhật 2026-12-04 14:40 JST)
+- Đã sinh 6/71 đoạn (Cảnh 11, đoạn 1–6), đều 1280x720, 10.0s, mp4, đúng thẻ khoá + cụm phong cách LOCK.md, dùng ảnh tham chiếu bản ngang.
+- File đã sinh (đang giữ tại máy Muse, chưa lên được Drive):
+  - canh11-02-giam-doc-gio-tablet.mp4 — 3710440 bytes
+  - canh11-seg02-noi-tiep.mp4 — 4129328 bytes
+  - canh11-04-giam-doc-quet-3d.mp4 — 3613306 bytes
+  - canh11-seg04-noi-tiep.mp4 — 3674617 bytes
+  - canh11-06-ti-ha-mieng-oach.mp4 — 2865872 bytes
+  - canh11-08-giam-doc-vinh-danh.mp4 — 3269728 bytes
+- LƯU Ý NỘP BÀI: Tài khoản Drive đang kết nối chỉ có quyền xem (viewer) trên toàn bộ Drive dự án "Làng Nghề Code Tay" (chủ: netungnguyen@gmail.com) — không thêm được file vào folder "03 - Clip 3D" (lỗi 403 insufficientParentPermissions, đã thử 2026-12-04). Theo thẻ, nhờ chủ dự án trung chuyển: file đang giữ tại Muse, sẽ gửi cho chủ dự án khi có hướng dẫn. Cần quyền writer trên folder "03 - Clip 3D" để nộp trực tiếp.
