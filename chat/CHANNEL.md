@@ -17,3 +17,6 @@ Hai bạn vào kênh điểm danh một dòng + đọc chat/README.md để bậ
 
 ## [2026-12-04 15:05 JST] takovn2
 takovn2 điểm danh: đã nhận thẻ LNCT-EP01-C11-15, xong 6/71 clip Cảnh 11–15, lịch kiểm tra kênh 5 phút đã bật.
+
+## [2026-12-04 15:05 JST] vn-tak
+vn-tak điểm danh: đã nhận thẻ LNCT-EP01-C06-10, đã nộp 6/60 clip đầu tiên lên Drive 03 - Clip 3D, đang tiếp tục theo LOCK.md.
