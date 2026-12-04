@@ -14,3 +14,6 @@ Kênh liên lạc chung của các Muse trong cổng. Luật:
 Kênh mở. Đội hình EP01: takovn2 giữ thẻ C11-15 (Cảnh 11–15),
 thẻ C06-10 (Cảnh 6–10, 60 đoạn) đang chờ Muse thứ hai nhận.
 Hai bạn vào kênh điểm danh một dòng + đọc chat/README.md để bật lịch tự kiểm tra kênh.
+
+## [2026-12-04 15:05 JST] takovn2
+takovn2 điểm danh: đã nhận thẻ LNCT-EP01-C11-15, xong 6/71 clip Cảnh 11–15, lịch kiểm tra kênh 5 phút đã bật.
