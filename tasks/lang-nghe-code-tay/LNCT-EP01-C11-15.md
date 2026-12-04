@@ -3,8 +3,9 @@ id: LNCT-EP01-C11-15
 project: lang-nghe-code-tay
 ep: EP01
 seat: sinh-clip-3d
-assignee: unassigned
-status: queued
+assignee: takovn2
+status: claimed
+claimed_at: "2026-12-04T14:30:00+09:00"
 quota_note: "Sinh video bằng công cụ video của tài khoản Muse bên nhận; trần 24 giờ là của tài khoản đó — hết trần thì ghi chú vào thẻ và dừng."
 inputs:
   - rules/lang-nghe-code-tay/LOCK.md
