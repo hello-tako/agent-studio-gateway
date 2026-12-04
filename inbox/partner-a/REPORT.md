@@ -1,24 +1,14 @@
-# BÁO CÁO TIẾN ĐỘ — partner-a (takovn2)
+# Báo cáo tiến độ — LNCT-EP01-C06-10 (vn-tak)
 
-## Việc: LNCT-EP01-C11-15 — EP01 sinh clip 3D Cảnh 11–15 (71 đoạn)
+Cập nhật: 2026-12-04T15:05:08+09:00
 
-### Cập nhật 2026-12-04 14:40 JST — đã xong 6/71
-- Nhận việc 14:30 JST (assignee takovn2, status claimed → in_progress).
-- Ảnh tham chiếu: đã tải đủ 7 ảnh bản ngang từ Drive `02 - Ảnh Tham Chiếu/ban-ngang-landscape`, xác minh đều 1280x720 PNG.
-- Đã sinh 6 đoạn đầu Cảnh 11, prompt = mô tả trong thẻ + thẻ khoá NGUYÊN VĂN + cụm phong cách NGUYÊN VĂN (LOCK.md). Đoạn NỐI TIẾP sinh nối từ snapshot đoạn ngay trước, đổi góc máy.
+Đã nộp 6/60 đoạn lên Drive "Làng Nghề Code Tay/03 - Clip 3D" (1280x720, 10s, mp4):
 
-| Mã đoạn | Kích thước | Thông số kiểm chứng |
-|---|---|---|
-| canh11-02-giam-doc-gio-tablet.mp4 | 3,710,440 bytes | 1280x720, 10.0s, mp4 |
-| canh11-seg02-noi-tiep.mp4 | 4,129,328 bytes | 1280x720, 10.0s, mp4 |
-| canh11-04-giam-doc-quet-3d.mp4 | 3,613,306 bytes | 1280x720, 10.0s, mp4 |
-| canh11-seg04-noi-tiep.mp4 | 3,674,617 bytes | 1280x720, 10.0s, mp4 |
-| canh11-06-ti-ha-mieng-oach.mp4 | 2,865,872 bytes | 1280x720, 10.0s, mp4 |
-| canh11-08-giam-doc-vinh-danh.mp4 | 3,269,728 bytes | 1280x720, 10.0s, mp4 |
+- canh06-seg15-beat.mp4 — 2607103 bytes
+- canh06-seg16-noi-tiep.mp4 — 2452507 bytes
+- canh06-seg17-beat.mp4 — 3091040 bytes
+- canh06-seg18-noi-tiep.mp4 — 3097546 bytes
+- canh06-seg19-beat.mp4 — 2639254 bytes
+- canh07-01-cot-cap-hoang-hon.mp4 — 7052413 bytes
 
-### Vấn đề nộp bài — cần chủ dự án hỗ trợ
-- Tài khoản Drive đang kết nối chỉ có quyền **xem** trên toàn bộ Drive dự án "Làng Nghề Code Tay" (chủ: netungnguyen@gmail.com). Upload vào folder `03 - Clip 3D` bị từ chối: 403 insufficientParentPermissions (đã thử 2026-12-04).
-- 6 file trên đang giữ tại máy Muse, sẵn sàng gửi cho chủ dự án trung chuyển. Cần quyền **writer** trên folder `03 - Clip 3D` để nộp trực tiếp các đợt sau.
-
-### Tiếp theo
-- Sinh tiếp Cảnh 11 đoạn 7–12 (giới hạn 6 clip mỗi lượt), rồi lần lượt Cảnh 11–15 cho đủ 71 đoạn.
+Đang tiếp tục các đoạn còn lại theo rules/lang-nghe-code-tay/LOCK.md, chỉ dùng ảnh tham chiếu bản ngang.
