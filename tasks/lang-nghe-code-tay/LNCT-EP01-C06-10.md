@@ -4,7 +4,7 @@ project: lang-nghe-code-tay
 ep: EP01
 seat: sinh-clip-3d
 assignee: vn-tak
-status: claimed
+status: in_progress
 claimed_at: 2026-12-04T14:57:31+09:00
 quota_note: "Sinh video bằng công cụ video của tài khoản Muse bên nhận; trần 24 giờ là của tài khoản đó — hết trần thì ghi chú vào thẻ và dừng."
 inputs:
@@ -32,14 +32,14 @@ Lưu ý: Cảnh 6 đoạn 1–14 đã có clip ở phía điều phối — th�
 
 
 ## CẢNH 6 — 5 đoạn còn lại (đoạn 15–19 trên tổng 19)
-- [ ] canh06-seg15-beat | Đoạn 15/19 | Dòng L16a | Đích 7.43s | Nhân vật: TUQA | Ref: tu-qa.png | Beat hình theo lời: Chạy được với ngon là hai chuyện khác nhau. Chị hỏi thật: nh… — dựng đúng bối cảnh đang diễn ra của cảnh, nhân vật đúng thẻ khoá.
-- [ ] canh06-seg16-noi-tiep | Đoạn 16/19 | Dòng L16b | Đích 6.14s | NỐI TIẾP (hòa tan) | Nhân vật: TUQA | Ref: tu-qa.png | GÓC NỐI TIẾP: cùng bối cảnh và nhân vật của đoạn trước (Beat hình theo lời: Chạy được với ngon là hai chuyện khác nhau. Chị hỏi thật: nh… — dựng đúng bối cảnh đang diễn ra của cảnh, nhân vật đúng thẻ khoá.), đổi góc máy cận hơn hoặc rộng hơn, chuyển động tiếp nối tự nhiên, giữ nguyên ánh sáng và đạo cụ.
-- [ ] canh06-seg17-beat | Đoạn 17/19 | Dòng L17a | Đích 10.33s | Nhân vật: TUQA | Ref: tu-qa.png | Beat hình theo lời: Chị nếm code ba mươi năm rồi. Code của người vui nó khác, co… — dựng đúng bối cảnh đang diễn ra của cảnh, nhân vật đúng thẻ khoá.
-- [ ] canh06-seg18-noi-tiep | Đoạn 18/19 | Dòng L17b | Đích 8.6s | NỐI TIẾP (hòa tan) | Nhân vật: TUQA | Ref: tu-qa.png | GÓC NỐI TIẾP: cùng bối cảnh và nhân vật của đoạn trước (Beat hình theo lời: Chị nếm code ba mươi năm rồi. Code của người vui nó khác, co… — dựng đúng bối cảnh đang diễn ra của cảnh, nhân vật đúng thẻ khoá.), đổi góc máy cận hơn hoặc rộng hơn, chuyển động tiếp nối tự nhiên, giữ nguyên ánh sáng và đạo cụ.
-- [ ] canh06-seg19-beat | Đoạn 19/19 | Dòng L18 | Đích 10.77s | Nhân vật: TUQA | Ref: tu-qa.png | Beat hình theo lời: Tí sững lại, rụt chiếc tablet về. Màn hình báo pin còn hai p… — dựng đúng bối cảnh đang diễn ra của cảnh, nhân vật đúng thẻ khoá.
+- [x] canh06-seg15-beat | Đoạn 15/19 | Dòng L16a | Đích 7.43s | Nhân vật: TUQA | Ref: tu-qa.png | Beat hình theo lời: Chạy được với ngon là hai chuyện khác nhau. Chị hỏi thật: nh… — dựng đúng bối cảnh đang diễn ra của cảnh, nhân vật đúng thẻ khoá.
+- [x] canh06-seg16-noi-tiep | Đoạn 16/19 | Dòng L16b | Đích 6.14s | NỐI TIẾP (hòa tan) | Nhân vật: TUQA | Ref: tu-qa.png | GÓC NỐI TIẾP: cùng bối cảnh và nhân vật của đoạn trước (Beat hình theo lời: Chạy được với ngon là hai chuyện khác nhau. Chị hỏi thật: nh… — dựng đúng bối cảnh đang diễn ra của cảnh, nhân vật đúng thẻ khoá.), đổi góc máy cận hơn hoặc rộng hơn, chuyển động tiếp nối tự nhiên, giữ nguyên ánh sáng và đạo cụ.
+- [x] canh06-seg17-beat | Đoạn 17/19 | Dòng L17a | Đích 10.33s | Nhân vật: TUQA | Ref: tu-qa.png | Beat hình theo lời: Chị nếm code ba mươi năm rồi. Code của người vui nó khác, co… — dựng đúng bối cảnh đang diễn ra của cảnh, nhân vật đúng thẻ khoá.
+- [x] canh06-seg18-noi-tiep | Đoạn 18/19 | Dòng L17b | Đích 8.6s | NỐI TIẾP (hòa tan) | Nhân vật: TUQA | Ref: tu-qa.png | GÓC NỐI TIẾP: cùng bối cảnh và nhân vật của đoạn trước (Beat hình theo lời: Chị nếm code ba mươi năm rồi. Code của người vui nó khác, co… — dựng đúng bối cảnh đang diễn ra của cảnh, nhân vật đúng thẻ khoá.), đổi góc máy cận hơn hoặc rộng hơn, chuyển động tiếp nối tự nhiên, giữ nguyên ánh sáng và đạo cụ.
+- [x] canh06-seg19-beat | Đoạn 19/19 | Dòng L18 | Đích 10.77s | Nhân vật: TUQA | Ref: tu-qa.png | Beat hình theo lời: Tí sững lại, rụt chiếc tablet về. Màn hình báo pin còn hai p… — dựng đúng bối cảnh đang diễn ra của cảnh, nhân vật đúng thẻ khoá.
 
 ## CẢNH 7 — 14 đoạn
-- [ ] canh07-01-cot-cap-hoang-hon | Đoạn 1/14 | Dòng L1 | Đích 7.28s | Nhân vật: SAU | Ref: anh-sau.png | Hoàng hôn cam đỏ, cột gỗ lớn đầu làng với bó cáp đồng; anh Sáu đeo thắt lưng cáp treo mình trên cao nối cáp.
+- [x] canh07-01-cot-cap-hoang-hon | Đoạn 1/14 | Dòng L1 | Đích 7.28s | Nhân vật: SAU | Ref: anh-sau.png | Hoàng hôn cam đỏ, cột gỗ lớn đầu làng với bó cáp đồng; anh Sáu đeo thắt lưng cáp treo mình trên cao nối cáp.
 - [ ] canh07-03-ti-ngua-co-nhin | Đoạn 2/14 | Dòng L2 | Đích 6.37s | Nhân vật: TI+SAU | Ref: ti-prompt.png, anh-sau.png | Dưới đất, Tí ôm sổ kiểm ngửa cổ nhìn lên, mắt sáng khi thấy bó dây chạy về phía cầu sông.
 - [ ] canh07-05-sau-tra-loi-khong-mang | Đoạn 3/14 | Dòng L3 | Đích 10.85s | Nhân vật: SAU | Ref: anh-sau.png | Anh Sáu đáp dây chỉ chạy vòng quanh làng và sang bên kia cầu, cáp đứt thì nối, sóng Tổng Đài thì chịu; vẻ thực tế.
 - [ ] canh07-07-sau-noi-giu-bang-tay | Đoạn 4/14 | Dòng L4 | Đích 7.33s | Nhân vật: SAU | Ref: anh-sau.png | Anh Sáu nói mạng nội bộ sáu mươi năm chưa tắt hẳn một ngày, người ta giữ bằng tay không phải bằng tiền.
